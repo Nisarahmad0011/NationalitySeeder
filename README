@@ -1,0 +1,12 @@
+## Nationality Seeder
+
+This seeder inserts a complete list of nationalities for all countries into the `nationalities` table.
+
+It uses Laravel's `updateOrCreate` method to prevent duplicate records and ensure clean, repeatable seeding.
+
+### Features
+
+- Includes nationalities for all countries
+- Uses `updateOrCreate`
+- Safe to run multiple times
+- Ready to use in Laravel projects
